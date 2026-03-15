@@ -1,0 +1,30 @@
+{
+  "name": "my-swagger-api",
+  "version": "1.0.0",
+  "description": "Public Swagger API with JWT Authentication",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "pm2:start": "pm2 start index.js --name swagger-api",
+    "pm2:stop": "pm2 stop swagger-api",
+    "pm2:restart": "pm2 restart swagger-api",
+    "pm2:delete": "pm2 delete swagger-api",
+    "pm2:logs": "pm2 logs swagger-api",
+    "pm2:setup": "pm2 start index.js --name swagger-api && pm2 save && pm2 startup",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["swagger", "api", "express", "jwt"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "pm2": "^5.3.0"
+  }
+}
